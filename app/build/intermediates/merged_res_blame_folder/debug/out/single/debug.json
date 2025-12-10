@@ -1,114 +1,110 @@
 [
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_fraud_result.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_fraud_result.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/drawable_bg_pill_green.xml.flat",
+        "source": "com.digirakshak.app-main-55:/drawable/bg_pill_green.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\drawable_bg_pill_red.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\drawable\\bg_pill_red.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_main.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_main.xml"
     },
     {
         "merged": "com.digirakshak.app-merged_res-53:/mipmap-anydpi-v26_ic_launcher_foreground.xml.flat",
         "source": "com.digirakshak.app-main-55:/mipmap-anydpi-v26/ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_item_community_post.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\item_community_post.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_item_language.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/item_language.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\menu_bottom_navigation.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\menu\\bottom_navigation.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_camera.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_camera.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\xml_file_paths.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\xml\\file_paths.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_dashboard.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_dashboard.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_item_chat_message.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\item_chat_message.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_ai_assistant.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_ai_assistant.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\mipmap-anydpi-v26\\ic_launcher.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_emergency_contacts.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_emergency_contacts.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_dashboard.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_dashboard.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_item_community_post.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/item_community_post.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_settings.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_settings.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_splash_screen.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_splash_screen.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_splash_screen.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_splash_screen.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_settings.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_settings.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_ai_assistant.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_ai_assistant.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_community.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_community.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_analytics.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_analytics.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_item_comment.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/item_comment.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_item_comment.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\item_comment.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/drawable_bg_pill_red.xml.flat",
+        "source": "com.digirakshak.app-main-55:/drawable/bg_pill_red.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\drawable\\ic_launcher_background.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/xml_file_paths.xml.flat",
+        "source": "com.digirakshak.app-main-55:/xml/file_paths.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_item_language.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\item_language.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.digirakshak.app-main-55:/drawable/ic_launcher_background.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_post_details.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_post_details.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.digirakshak.app-main-55:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.digirakshak.app-main-55:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_item_sms.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\item_sms.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/menu_bottom_navigation.xml.flat",
+        "source": "com.digirakshak.app-main-55:/menu/bottom_navigation.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_main.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_language_onboarding.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_language_onboarding.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\mipmap-anydpi-v26_ic_launcher_foreground.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\mipmap-anydpi-v26\\ic_launcher_foreground.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/drawable_bg_pill_cyan.xml.flat",
+        "source": "com.digirakshak.app-main-55:/drawable/bg_pill_cyan.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\drawable_bg_pill_cyan.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\drawable\\bg_pill_cyan.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_help.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_help.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_language_onboarding.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_language_onboarding.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_item_chat_message.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/item_chat_message.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_camera.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_camera.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_post_details.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_post_details.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_help.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_help.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_analytics.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_analytics.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\drawable_bg_pill_green.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\drawable\\bg_pill_green.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_activity_fraud_result.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/activity_fraud_result.xml"
     },
     {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_emergency_contacts.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_emergency_contacts.xml"
-    },
-    {
-        "merged": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-merged_res-53:\\layout_activity_community.xml.flat",
-        "source": "C:\\Users\\Vaibhab\\.gradle\\daemon\\8.5\\com.digirakshak.app-main-55:\\layout\\activity_community.xml"
+        "merged": "com.digirakshak.app-merged_res-53:/layout_item_sms.xml.flat",
+        "source": "com.digirakshak.app-main-55:/layout/item_sms.xml"
     }
 ]
